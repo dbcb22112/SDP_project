@@ -1,5 +1,21 @@
 # SDP_project
 
+
+📥 Download the CTF Virtual Machine  
+The complete virtual machine can be downloaded using the link below:
+
+🔗 https://drive.google.com/file/d/1pfv-eOoM86BNmOkdQkIq_H5C1vpfWT-a/view?usp=drive_link 
+
+The Google Drive folder contains:
+
+🗂️ West-Wild-v1.1.ovf – Virtual machine configuration file
+
+💽 West-Wild-v1.1-disk1.vmdk – Virtual machine disk image
+
+📑 West-Wild-v1.1.mf – Manifest file for integrity check
+
+⚡ Tip: Download all files together before importing the virtual machine into your hypervisor (VMware/VirtualBox).
+
 Instructions:
 
 1.Open CTF report in the file for the CTF machine report.
